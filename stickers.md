@@ -165,6 +165,7 @@ Stickers which have been confirmed, or strongly believed to be lost.
 - L46 - [Reddit user Afaith_1](https://www.reddit.com/r/PlaydeadsInside/s/mPfxvoJOj6) was found by Raezores and Kappa. Raezores contacted them on 13.05.2026, but received no reply. **Update:** ItsAviairy asked about the sticker on 22.09.2026, and [Afaith_1 confirmed the same day that it is lost](https://www.reddit.com/r/PlaydeadsInside/s/Mw7kYDi7Yo). 22.09.2026.
 - L47 - [Facebook Marketplace seller Liz Toft](https://www.facebook.com/share/p/1BWWx9Sfk6/?mibextid=wwXIfr) was contacted by Raezores on 04.10.2026, and confirmed the sticker was lost on 09.10.2026. **Update:** Discord user DarkSoul bought this CE the same day. ([Discord link](https://discord.com/channels/460626942190813184/461275582970462209/1558175238242435094)). 09.10.2026.
 - <a id="L48"></a>L48 - Discord user Elie/aflatonios replied to [a post in the VGMvinyl Discord server](https://discord.com/channels/270635340610404353/286969896288649216/1562193202511876207), confirming that they own the CE but their sticker is lost. Via Raezores. 20.10.2026.
+- L49 - On 12.12.2026, Raezores found [a comment by Fumito Raynal](https://www.facebook.com/share/1A7G2HR9o3/?) on iam8bit's Facebook post dated 11.12.2019 and contacted Raynal. On 14.12.2026, Raynal confirmed via Messenger that the sticker was lost.
 
 ## Unknown stickers
 
